@@ -1,21 +1,18 @@
 {
- "ver": 25,
+ "ver": 26,
  "base": 16,
- "sha": "2a775f05908916f27515e97e1d26006412f3b7deee448e247f3791d216c94e2b",
- "size": 217169816,
+ "sha": "b8abd8c9f2a7694547ba17b8dbbd98e0c5cbacd6ed7db06ec6af3242065a9dab",
+ "size": 217175656,
  "files": [
-  "patch-25-0.bin",
-  "patch-25-1.bin",
-  "patch-25-2.bin",
-  "patch-25-3.bin",
-  "patch-25-4.bin"
+  "patch-26-0.bin",
+  "patch-26-1.bin",
+  "patch-26-2.bin",
+  "patch-26-3.bin",
+  "patch-26-4.bin"
  ],
  "notes": [
-  "New difficulty Training: the computer builds a base and an army but only fights back when you attack",
-  "Multiplayer: everyone presses Ready, then the match starts after 5 seconds. Unready stops it",
-  "Dolphins, octopuses, eels, sharks and orcas are unseen until they attack, even for ships with sonar",
-  "Ctrl+click on the water hits sea creatures you cannot see",
-  "Auras are easier to find: see BONUSES in the army guide and the round mark in the build menu",
-  "Dug in soldiers no longer shut your ore harvesters in"
+  "Units find a way around others instead of pushing through, and wait a moment when the road is blocked",
+  "Multiplayer: up to four teams, A to D. Teammates are listed next to each other",
+  "The host can click a computer to change its team"
  ]
 }
