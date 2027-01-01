@@ -1,10 +1,18 @@
 {
- "ver": 16,
+ "ver": 17,
  "base": 16,
- "sha": "",
- "size": 0,
- "files": [],
+ "sha": "10972b0ea147758805d45ed96e6269d654d8636d9dd793d0d72b0baccbeeddd0",
+ "size": 65603828,
+ "files": [
+  "patch-17-0.bin",
+  "patch-17-1.bin"
+ ],
  "notes": [
-  "The game can update itself from the menu"
+  "New side: Desert Crown with Egypt, Turkey, Saudi Arabia and Morocco",
+  "Sandmole Harvester burrows home, sandstorm as superweapon",
+  "Sea creatures: dolphin, octopus, eel and shark",
+  "New soldiers for all armies, each with a body and gear of its own",
+  "Result screen with score, economy and curves. New: surrender",
+  "All text in Arabic if you want (Settings, Gameplay)"
  ]
 }
