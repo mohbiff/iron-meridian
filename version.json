@@ -1,18 +1,18 @@
 {
- "ver": 26,
+ "ver": 27,
  "base": 16,
- "sha": "b8abd8c9f2a7694547ba17b8dbbd98e0c5cbacd6ed7db06ec6af3242065a9dab",
- "size": 217175656,
+ "sha": "155a1d22a52b8601476ab54695d12442ef8d40b0f1e2b2aaa90942c7cfca62b7",
+ "size": 217184648,
  "files": [
-  "patch-26-0.bin",
-  "patch-26-1.bin",
-  "patch-26-2.bin",
-  "patch-26-3.bin",
-  "patch-26-4.bin"
+  "patch-27-0.bin",
+  "patch-27-1.bin",
+  "patch-27-2.bin",
+  "patch-27-3.bin",
+  "patch-27-4.bin"
  ],
  "notes": [
-  "Units find a way around others instead of pushing through, and wait a moment when the road is blocked",
-  "Multiplayer: up to four teams, A to D. Teammates are listed next to each other",
-  "The host can click a computer to change its team"
+  "Choose where you start: open the map in the menu and click a number. Works alone and in multiplayer",
+  "In multiplayer a start can only be taken by one player. The host places the computers",
+  "Players without a choice start next to their teammates and far from the enemy"
  ]
 }
