@@ -1,18 +1,18 @@
 {
- "ver": 17,
+ "ver": 18,
  "base": 16,
- "sha": "10972b0ea147758805d45ed96e6269d654d8636d9dd793d0d72b0baccbeeddd0",
- "size": 65603828,
+ "sha": "1997df147c4d112cf07f21b190e7297454a7b9385f9606785de7e57a390a5f92",
+ "size": 81469392,
  "files": [
-  "patch-17-0.bin",
-  "patch-17-1.bin"
+  "patch-18-0.bin",
+  "patch-18-1.bin"
  ],
  "notes": [
-  "New side: Desert Crown with Egypt, Turkey, Saudi Arabia and Morocco",
-  "Sandmole Harvester burrows home, sandstorm as superweapon",
-  "Sea creatures: dolphin, octopus, eel and shark",
-  "New soldiers for all armies, each with a body and gear of its own",
-  "Result screen with score, economy and curves. New: surrender",
-  "All text in Arabic if you want (Settings, Gameplay)"
+  "Every country has a fourth advantage nobody else has",
+  "New buttons: Recon Scan, Overclock, Smugglers, Mercenaries",
+  "Tunnels for Vietnam, tank salvage for Germany, winter for Russia",
+  "No more radio noise in the voices of your units",
+  "Photo style icons for Desert Crown and the sea creatures",
+  "Overview of all 16 countries fits on one page"
  ]
 }
