@@ -1,18 +1,21 @@
 {
- "ver": 22,
+ "ver": 23,
  "base": 16,
- "sha": "c9dfdb9dbb6ba56bab7d15bcd82d3c9eac96bdbf9f84bc4e5139cd0ba39e966e",
- "size": 190067280,
+ "sha": "f781b6cd8b798d78a30b1f86b65b3f763ba02a528dd9c1d551ca3fa187380c1d",
+ "size": 216997028,
  "files": [
-  "patch-22-0.bin",
-  "patch-22-1.bin",
-  "patch-22-2.bin",
-  "patch-22-3.bin",
-  "patch-22-4.bin"
+  "patch-23-0.bin",
+  "patch-23-1.bin",
+  "patch-23-2.bin",
+  "patch-23-3.bin",
+  "patch-23-4.bin"
  ],
  "notes": [
-  "Ore harvesters are empty, half full or full, and you can see it",
-  "New selection panel with symbols: point at one to read what it means",
-  "Hunter IFV and Warp Harvester are a little weaker, Fenrir and Scarab a little tougher"
+  "New map Mayflower for up to 4v4: no bridges, a big island in the middle and 32 oil derricks",
+  "Landing Craft for every side: carries 10 soldiers or 5 vehicles",
+  "Oil derricks: capture one with an Engineer for 3 credits every second",
+  "The Soviet Bloc gets the Bulwark Flak Ship against aircraft",
+  "The special buttons have symbols, and explain themselves when you point at them",
+  "Patch notes for every prototype in the menu"
  ]
 }
