@@ -1,16 +1,21 @@
 {
- "ver": 24,
+ "ver": 25,
  "base": 16,
- "sha": "3858285954b810223d5008c0decf3d4f433ce1c2ba75e94572b4b45905707a7b",
- "size": 217158664,
+ "sha": "2a775f05908916f27515e97e1d26006412f3b7deee448e247f3791d216c94e2b",
+ "size": 217169816,
  "files": [
-  "patch-24-0.bin",
-  "patch-24-1.bin",
-  "patch-24-2.bin",
-  "patch-24-3.bin",
-  "patch-24-4.bin"
+  "patch-25-0.bin",
+  "patch-25-1.bin",
+  "patch-25-2.bin",
+  "patch-25-3.bin",
+  "patch-25-4.bin"
  ],
  "notes": [
-  "Shroud Generator for the Alliance: hides everything within 8 squares from the enemy, two at most"
+  "New difficulty Training: the computer builds a base and an army but only fights back when you attack",
+  "Multiplayer: everyone presses Ready, then the match starts after 5 seconds. Unready stops it",
+  "Dolphins, octopuses, eels, sharks and orcas are unseen until they attack, even for ships with sonar",
+  "Ctrl+click on the water hits sea creatures you cannot see",
+  "Auras are easier to find: see BONUSES in the army guide and the round mark in the build menu",
+  "Dug in soldiers no longer shut your ore harvesters in"
  ]
 }
