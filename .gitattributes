@@ -1,0 +1,3 @@
+*.sig binary
+*.bin binary
+version.json -text
