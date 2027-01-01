@@ -1,19 +1,20 @@
 {
- "ver": 19,
+ "ver": 20,
  "base": 16,
- "sha": "fa53779f410ba3681c4f0a0adb4918899c6d71108285770622058045a480d9e8",
- "size": 132470940,
+ "sha": "205ef3aa17cea58c2a97fcef06ed30f3bf9dfbac38c640e68c78df8750a04004",
+ "size": 177882116,
  "files": [
-  "patch-19-0.bin",
-  "patch-19-1.bin",
-  "patch-19-2.bin"
+  "patch-20-0.bin",
+  "patch-20-1.bin",
+  "patch-20-2.bin",
+  "patch-20-3.bin"
  ],
  "notes": [
-  "All tanks, vehicles, ships and defenses redrawn: sharper and more realistic",
-  "Vehicles, aircraft and ships are built at the same time, each with its own tab",
-  "Ships pass under bridges, not over them",
-  "Artillery must stand still for 1.5 seconds before it fires",
-  "The Mortar Team, Drone Operator and two launchers are slower",
-  "Countries evened out after 300 test matches"
+  "New side: the Northern League with Sweden, Norway, Finland and Denmark",
+  "Snowcat Harvester drives on water and slows down whoever attacks it up close",
+  "Beetle Harvester unloads at the Construction Yard too and repairs itself",
+  "New pictures for every defense",
+  "The key list in the settings scrolls, nothing hides behind the buttons",
+  "Countries evened out after hundreds of test matches"
  ]
 }
