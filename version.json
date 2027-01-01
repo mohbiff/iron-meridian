@@ -1,20 +1,18 @@
 {
- "ver": 20,
+ "ver": 21,
  "base": 16,
- "sha": "205ef3aa17cea58c2a97fcef06ed30f3bf9dfbac38c640e68c78df8750a04004",
- "size": 177882116,
+ "sha": "4781a1ec69a1ae2ed62999c8b05f6792824986753eb25e6268b1bc4b5f1113e6",
+ "size": 177892164,
  "files": [
-  "patch-20-0.bin",
-  "patch-20-1.bin",
-  "patch-20-2.bin",
-  "patch-20-3.bin"
+  "patch-21-0.bin",
+  "patch-21-1.bin",
+  "patch-21-2.bin",
+  "patch-21-3.bin"
  ],
  "notes": [
-  "New side: the Northern League with Sweden, Norway, Finland and Denmark",
-  "Snowcat Harvester drives on water and slows down whoever attacks it up close",
-  "Beetle Harvester unloads at the Construction Yard too and repairs itself",
-  "New pictures for every defense",
-  "The key list in the settings scrolls, nothing hides behind the buttons",
-  "Countries evened out after hundreds of test matches"
+  "Auras: one unit on every side can strengthen your teammates, and half as much your own units",
+  "Select a single Titan, Laser Tank, Tortoise, Jackal or Jotun and press D to switch its aura on for $400",
+  "Ships near the shore stay on the water and no longer show up on the road",
+  "Scarab Tank is a little tougher, Ranger Tank a little weaker and dearer"
  ]
 }
