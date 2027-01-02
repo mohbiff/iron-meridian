@@ -1,18 +1,17 @@
 {
- "ver": 35,
+ "ver": 36,
  "base": 16,
- "sha": "7c4a0a964e04ef077cade284d62ed501af017ccbb85223ceb65819748063f5e7",
- "size": 217210216,
+ "sha": "eb35bde124817c762159bd3e31ba80f25de627b65673cc4957bd4422c52d4e93",
+ "size": 217212856,
  "files": [
-  "patch-35-0.bin",
-  "patch-35-1.bin",
-  "patch-35-2.bin",
-  "patch-35-3.bin",
-  "patch-35-4.bin"
+  "patch-36-0.bin",
+  "patch-36-1.bin",
+  "patch-36-2.bin",
+  "patch-36-3.bin",
+  "patch-36-4.bin"
  ],
  "notes": [
-  "Aurora, Sunlance and Sandstorm no longer destroy buildings or headquarters. They leave them with a quarter of their health at worst",
-  "Sunlance does a little less damage to units",
-  "New SCORE tab at the top once you have won or lost, so you can look at the numbers whenever you want"
+  "Loading landing craft is much smoother: ship and passengers agree on one beach, and everybody takes the straight road there",
+  "Nobody walks in circles at the water any more, and you see them drive up the ramp"
  ]
 }
