@@ -1,16 +1,17 @@
 {
- "ver": 31,
+ "ver": 32,
  "base": 16,
- "sha": "38a2ea10294770c8fa96f2d34ec6b2757d8e759c819a672c222e7b890d73667c",
- "size": 217199640,
+ "sha": "e7d8be43a9b4751f80bc5dc7106ec691230555afd860f7f1c580fd34291abda6",
+ "size": 217200408,
  "files": [
-  "patch-31-0.bin",
-  "patch-31-1.bin",
-  "patch-31-2.bin",
-  "patch-31-3.bin",
-  "patch-31-4.bin"
+  "patch-32-0.bin",
+  "patch-32-1.bin",
+  "patch-32-2.bin",
+  "patch-32-3.bin",
+  "patch-32-4.bin"
  ],
  "notes": [
-  "Multiplayer: pick - instead of a team and you fight alone against everybody, mixed with teams if you like"
+  "You can now build next to your teammates' buildings",
+  "Oil derricks that you or a teammate have captured count too. Lose the derrick and you cannot build more there"
  ]
 }
