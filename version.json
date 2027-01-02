@@ -1,18 +1,21 @@
 {
- "ver": 27,
+ "ver": 28,
  "base": 16,
- "sha": "155a1d22a52b8601476ab54695d12442ef8d40b0f1e2b2aaa90942c7cfca62b7",
- "size": 217184648,
+ "sha": "362c12e4774afde4d2385f7e97ad8c29847371f99c665507b9e6fc4261bf251d",
+ "size": 217193480,
  "files": [
-  "patch-27-0.bin",
-  "patch-27-1.bin",
-  "patch-27-2.bin",
-  "patch-27-3.bin",
-  "patch-27-4.bin"
+  "patch-28-0.bin",
+  "patch-28-1.bin",
+  "patch-28-2.bin",
+  "patch-28-3.bin",
+  "patch-28-4.bin"
  ],
  "notes": [
-  "Choose where you start: open the map in the menu and click a number. Works alone and in multiplayer",
-  "In multiplayer a start can only be taken by one player. The host places the computers",
-  "Players without a choice start next to their teammates and far from the enemy"
+  "Anti-air buildings now stop shots from the big ships within 6 squares, one every 8 seconds",
+  "This works against Skylark, Hailstorm, Dragon, Tempest and Ymir. Two or three ships still get through",
+  "Out of the match or given up? You see the whole map, on the screen and on the radar",
+  "Gunships and strike drones can now fire at aircraft. Only the Colossus Airship still cannot",
+  "Submarines and frogmen are unseen until they attack too. Nobody has sonar any more",
+  "Fixed: the result screen could mix up the players while the others were still playing"
  ]
 }
