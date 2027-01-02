@@ -1,21 +1,20 @@
 {
- "ver": 40,
+ "ver": 41,
  "base": 16,
- "sha": "994571544a1285a0298fa284550795c562d16e0c6588b184e89acfa4ec40151d",
- "size": 217832092,
+ "sha": "231919f44f403c7619fa507e4d102feca02b438938e62737c4190eeb8eefe7c6",
+ "size": 237934148,
  "files": [
-  "patch-40-0.bin",
-  "patch-40-1.bin",
-  "patch-40-2.bin",
-  "patch-40-3.bin",
-  "patch-40-4.bin"
+  "patch-41-0.bin",
+  "patch-41-1.bin",
+  "patch-41-2.bin",
+  "patch-41-3.bin",
+  "patch-41-4.bin",
+  "patch-41-5.bin"
  ],
  "notes": [
-  "Double click a Barracks, War Factory, Airfield or Shipyard to choose it as exit 1, 2 or 3. Units come out of the chosen ones in turn",
-  "Without a choice, units take turns between up to three buildings. Green is exit 1, yellow is 2 and red is 3",
-  "Every extra building now adds 50% production speed instead of 25%, up to 250% with four. The speed is shown in the panel",
-  "Skylark Carrier sends real strike jets that take off, fire missiles and fly home",
-  "Scorpion Launcher and Drone Operator have new, realistic drones",
-  "The frame rate text has moved to the top left corner"
+  "New map: WORLD WAR for up to 4v4. West plays against east, with starting positions in even pairs",
+  "West: North America, South America, Africa and western Antarctica. East: Europe, Asia, Australia and eastern Antarctica",
+  "Four bridges join the continents. The one between Africa and Arabia is the front, and every bridge can be destroyed and repaired",
+  "Small islands with gold and oil derricks for whoever gets there first"
  ]
 }
