@@ -1,19 +1,18 @@
 {
- "ver": 33,
+ "ver": 34,
  "base": 16,
- "sha": "775202f8ffecbd6428f27c46ecd5b99b402d1c7ab9cdd7bd80791e346b958a3d",
- "size": 217203848,
+ "sha": "d0ee9a29a51ed598e655e8f43f22a48b17d10f24cfdbe2ded9d2061d38c9d2a1",
+ "size": 217207224,
  "files": [
-  "patch-33-0.bin",
-  "patch-33-1.bin",
-  "patch-33-2.bin",
-  "patch-33-3.bin",
-  "patch-33-4.bin"
+  "patch-34-0.bin",
+  "patch-34-1.bin",
+  "patch-34-2.bin",
+  "patch-34-3.bin",
+  "patch-34-4.bin"
  ],
  "notes": [
-  "Units now move in straight, smooth lines instead of zigzag, and no longer stop in every turn",
-  "You pass through your own and your teammates' units. Nobody is shoved away or gets stuck",
-  "An enemy in the way slows you down, but you slide around him instead of standing still",
-  "Groups choose free places when somebody already stands at the goal"
+  "Your units can go on board a teammate's landing craft. The owner sails it, and you can get off whenever it lies next to a beach",
+  "A player who has no building left is out of the match, and all his units disappear",
+  "A headquarters vehicle still counts, even on board a ship: with it you can start again"
  ]
 }
