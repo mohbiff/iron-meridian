@@ -1,17 +1,17 @@
 {
- "ver": 38,
+ "ver": 39,
  "base": 16,
- "sha": "9f88e525f455afb8d755494fb83b2e3db61c8da8f8dbcfd9123b507f13b5e03c",
- "size": 217224312,
+ "sha": "8406ad52efb74be3763fd8d82d66d28f46e7d06be6a2d7c3b633fea1cdd9e2a7",
+ "size": 217226600,
  "files": [
-  "patch-38-0.bin",
-  "patch-38-1.bin",
-  "patch-38-2.bin",
-  "patch-38-3.bin",
-  "patch-38-4.bin"
+  "patch-39-0.bin",
+  "patch-39-1.bin",
+  "patch-39-2.bin",
+  "patch-39-3.bin",
+  "patch-39-4.bin"
  ],
  "notes": [
-  "Warhead no longer destroys headquarters, defenses, superweapons or other expensive buildings. It leaves them with a quarter of their health at worst",
-  "Barracks, power plants, radars, airfields, shipyards and other light buildings can still be destroyed"
+  "New choice when you set up a match: map hidden or revealed. With a revealed map you see everything from the start",
+  "Works alone and in multiplayer, where the host decides. Shroud Generators still hide what is around them"
  ]
 }
