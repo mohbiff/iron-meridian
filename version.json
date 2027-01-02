@@ -1,17 +1,17 @@
 {
- "ver": 29,
+ "ver": 30,
  "base": 16,
- "sha": "e7510a20be4b27ae4336c19fd60c9c42fc8e0ac4f296576485b4a2dd512d6874",
- "size": 217194392,
+ "sha": "6f620ec78f96058eef5436ab7412ef59369712f9b02816a924a9cd85f70eb401",
+ "size": 217197976,
  "files": [
-  "patch-29-0.bin",
-  "patch-29-1.bin",
-  "patch-29-2.bin",
-  "patch-29-3.bin",
-  "patch-29-4.bin"
+  "patch-30-0.bin",
+  "patch-30-1.bin",
+  "patch-30-2.bin",
+  "patch-30-3.bin",
+  "patch-30-4.bin"
  ],
  "notes": [
-  "Every side can now buy its aura on a warship too, for $400",
-  "Sentinel Frigate, Bulwark Flak Ship, Manta Missile Boat, Barracuda Corvette and Skerry Corvette"
+  "Sonar is back, as a purchase: $3000 on one of the five warships that can carry an aura",
+  "It shows everything under the water within 10 squares to you and your team, as long as the ship lives"
  ]
 }
