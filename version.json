@@ -1,17 +1,19 @@
 {
- "ver": 32,
+ "ver": 33,
  "base": 16,
- "sha": "e7d8be43a9b4751f80bc5dc7106ec691230555afd860f7f1c580fd34291abda6",
- "size": 217200408,
+ "sha": "775202f8ffecbd6428f27c46ecd5b99b402d1c7ab9cdd7bd80791e346b958a3d",
+ "size": 217203848,
  "files": [
-  "patch-32-0.bin",
-  "patch-32-1.bin",
-  "patch-32-2.bin",
-  "patch-32-3.bin",
-  "patch-32-4.bin"
+  "patch-33-0.bin",
+  "patch-33-1.bin",
+  "patch-33-2.bin",
+  "patch-33-3.bin",
+  "patch-33-4.bin"
  ],
  "notes": [
-  "You can now build next to your teammates' buildings",
-  "Oil derricks that you or a teammate have captured count too. Lose the derrick and you cannot build more there"
+  "Units now move in straight, smooth lines instead of zigzag, and no longer stop in every turn",
+  "You pass through your own and your teammates' units. Nobody is shoved away or gets stuck",
+  "An enemy in the way slows you down, but you slide around him instead of standing still",
+  "Groups choose free places when somebody already stands at the goal"
  ]
 }
