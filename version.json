@@ -1,17 +1,17 @@
 {
- "ver": 37,
+ "ver": 38,
  "base": 16,
- "sha": "93f6299ed0b939ac706f9a97c5e49cb364eda8b57656fc7ce927c085bb7e0f79",
- "size": 217222680,
+ "sha": "9f88e525f455afb8d755494fb83b2e3db61c8da8f8dbcfd9123b507f13b5e03c",
+ "size": 217224312,
  "files": [
-  "patch-37-0.bin",
-  "patch-37-1.bin",
-  "patch-37-2.bin",
-  "patch-37-3.bin",
-  "patch-37-4.bin"
+  "patch-38-0.bin",
+  "patch-38-1.bin",
+  "patch-38-2.bin",
+  "patch-38-3.bin",
+  "patch-38-4.bin"
  ],
  "notes": [
-  "New HISTORY tab in the main menu with every match you play from now on: result, map, players, length and score",
-  "Click a match to see all the numbers and curves again. The last 200 matches are kept on your computer"
+  "Warhead no longer destroys headquarters, defenses, superweapons or other expensive buildings. It leaves them with a quarter of their health at worst",
+  "Barracks, power plants, radars, airfields, shipyards and other light buildings can still be destroyed"
  ]
 }
