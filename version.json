@@ -1,17 +1,17 @@
 {
- "ver": 36,
+ "ver": 37,
  "base": 16,
- "sha": "eb35bde124817c762159bd3e31ba80f25de627b65673cc4957bd4422c52d4e93",
- "size": 217212856,
+ "sha": "93f6299ed0b939ac706f9a97c5e49cb364eda8b57656fc7ce927c085bb7e0f79",
+ "size": 217222680,
  "files": [
-  "patch-36-0.bin",
-  "patch-36-1.bin",
-  "patch-36-2.bin",
-  "patch-36-3.bin",
-  "patch-36-4.bin"
+  "patch-37-0.bin",
+  "patch-37-1.bin",
+  "patch-37-2.bin",
+  "patch-37-3.bin",
+  "patch-37-4.bin"
  ],
  "notes": [
-  "Loading landing craft is much smoother: ship and passengers agree on one beach, and everybody takes the straight road there",
-  "Nobody walks in circles at the water any more, and you see them drive up the ramp"
+  "New HISTORY tab in the main menu with every match you play from now on: result, map, players, length and score",
+  "Click a match to see all the numbers and curves again. The last 200 matches are kept on your computer"
  ]
 }
