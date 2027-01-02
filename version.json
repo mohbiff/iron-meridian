@@ -1,21 +1,17 @@
 {
- "ver": 28,
+ "ver": 29,
  "base": 16,
- "sha": "362c12e4774afde4d2385f7e97ad8c29847371f99c665507b9e6fc4261bf251d",
- "size": 217193480,
+ "sha": "e7510a20be4b27ae4336c19fd60c9c42fc8e0ac4f296576485b4a2dd512d6874",
+ "size": 217194392,
  "files": [
-  "patch-28-0.bin",
-  "patch-28-1.bin",
-  "patch-28-2.bin",
-  "patch-28-3.bin",
-  "patch-28-4.bin"
+  "patch-29-0.bin",
+  "patch-29-1.bin",
+  "patch-29-2.bin",
+  "patch-29-3.bin",
+  "patch-29-4.bin"
  ],
  "notes": [
-  "Anti-air buildings now stop shots from the big ships within 6 squares, one every 8 seconds",
-  "This works against Skylark, Hailstorm, Dragon, Tempest and Ymir. Two or three ships still get through",
-  "Out of the match or given up? You see the whole map, on the screen and on the radar",
-  "Gunships and strike drones can now fire at aircraft. Only the Colossus Airship still cannot",
-  "Submarines and frogmen are unseen until they attack too. Nobody has sonar any more",
-  "Fixed: the result screen could mix up the players while the others were still playing"
+  "Every side can now buy its aura on a warship too, for $400",
+  "Sentinel Frigate, Bulwark Flak Ship, Manta Missile Boat, Barracuda Corvette and Skerry Corvette"
  ]
 }
