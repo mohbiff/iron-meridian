@@ -1,17 +1,16 @@
 {
- "ver": 30,
+ "ver": 31,
  "base": 16,
- "sha": "6f620ec78f96058eef5436ab7412ef59369712f9b02816a924a9cd85f70eb401",
- "size": 217197976,
+ "sha": "38a2ea10294770c8fa96f2d34ec6b2757d8e759c819a672c222e7b890d73667c",
+ "size": 217199640,
  "files": [
-  "patch-30-0.bin",
-  "patch-30-1.bin",
-  "patch-30-2.bin",
-  "patch-30-3.bin",
-  "patch-30-4.bin"
+  "patch-31-0.bin",
+  "patch-31-1.bin",
+  "patch-31-2.bin",
+  "patch-31-3.bin",
+  "patch-31-4.bin"
  ],
  "notes": [
-  "Sonar is back, as a purchase: $3000 on one of the five warships that can carry an aura",
-  "It shows everything under the water within 10 squares to you and your team, as long as the ship lives"
+  "Multiplayer: pick - instead of a team and you fight alone against everybody, mixed with teams if you like"
  ]
 }
