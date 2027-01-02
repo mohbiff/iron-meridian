@@ -1,18 +1,18 @@
 {
- "ver": 34,
+ "ver": 35,
  "base": 16,
- "sha": "d0ee9a29a51ed598e655e8f43f22a48b17d10f24cfdbe2ded9d2061d38c9d2a1",
- "size": 217207224,
+ "sha": "7c4a0a964e04ef077cade284d62ed501af017ccbb85223ceb65819748063f5e7",
+ "size": 217210216,
  "files": [
-  "patch-34-0.bin",
-  "patch-34-1.bin",
-  "patch-34-2.bin",
-  "patch-34-3.bin",
-  "patch-34-4.bin"
+  "patch-35-0.bin",
+  "patch-35-1.bin",
+  "patch-35-2.bin",
+  "patch-35-3.bin",
+  "patch-35-4.bin"
  ],
  "notes": [
-  "Your units can go on board a teammate's landing craft. The owner sails it, and you can get off whenever it lies next to a beach",
-  "A player who has no building left is out of the match, and all his units disappear",
-  "A headquarters vehicle still counts, even on board a ship: with it you can start again"
+  "Aurora, Sunlance and Sandstorm no longer destroy buildings or headquarters. They leave them with a quarter of their health at worst",
+  "Sunlance does a little less damage to units",
+  "New SCORE tab at the top once you have won or lost, so you can look at the numbers whenever you want"
  ]
 }
